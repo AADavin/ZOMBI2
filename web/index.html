@@ -163,6 +163,9 @@
   .hero h1 .z { color: var(--accent); }
   .hero .lede { font-size: clamp(1.15rem, 2.3vw, 1.4rem); color: var(--body); max-width: 40ch; margin-top: 18px; }
   .hero .sub { margin-top: 20px; max-width: 62ch; color: var(--muted); }
+  .hero .capabilities { margin-top: 20px; max-width: 62ch; }
+  .hero .capabilities ol { margin: 8px 0 0; padding-left: 1.4em; }
+  .hero .capabilities li + li { margin-top: 4px; }
   .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
 
   .btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 20px; border-radius: 9px; font-weight: 600; font-size: 0.98rem; border: 1px solid transparent; cursor: pointer; }
@@ -292,6 +295,14 @@
         <h1><span class="z">Z</span>OMBI2</h1>
         <p class="lede">Simulating genome and phylogenetic evolution.</p>
         <p class="sub">Evolve life end to end — <b>species trees</b>, then <b>genomes</b>, molecular <b>sequences</b> and <b>traits</b> along them. A ground-up redesign of ZOMBI, with a fast, composable Python library and a command-line interface.</p>
+        <div class="capabilities">
+          <p>ZOMBI2 combines three capabilities:</p>
+          <ol>
+            <li>Simulation of whole genomes, including gene order and nucleotide sequences within and between genes.</li>
+            <li>Interdependent evolution of genomes and traits.</li>
+            <li>Simulations initialised from a real annotated genome.</li>
+          </ol>
+        </div>
         <div class="hero-actions">
           <a class="btn btn-primary" href="https://github.com/AADavin/zombi2">View on GitHub</a>
           <a class="btn btn-ghost" href="gallery.html">See the gallery</a>
