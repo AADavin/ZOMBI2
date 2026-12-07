@@ -19,7 +19,7 @@ ZOMBI2 combines three capabilities:
 
 1. Simulation of whole genomes, including gene order and nucleotide sequences within and between genes.
 2. Interdependent evolution of genomes and traits.
-3. Simulations initialised from a real annotated genome.
+3. Simulations initialised from a random or a real annotated genome.
 
 ---
 
