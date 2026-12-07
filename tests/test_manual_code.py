@@ -371,11 +371,19 @@ def test_every_flag_the_manual_names_in_prose_exists():
     # Drop it here when the alias goes, and the manual's note has to go with it.
     declared.add("--bundle")
 
+    # The performance page also names the flags of the benchmark scripts it publishes. Those are not
+    # zombi2 commands, so they are read from the scripts themselves, and only that page may use them.
+    benchmarks = pathlib.Path(__file__).resolve().parent.parent / "assets" / "performance"
+    script_flags = {flag for script in benchmarks.rglob("*.py")
+                    for flag in re.findall(r"""add_argument\(\s*["'](--[a-z][a-z0-9-]+)["']""",
+                                           script.read_text(encoding="utf-8"))}
+
     missing = []
     for chapter in _chapters():
         text = chapter.read_text(encoding="utf-8")
+        known = declared | script_flags if chapter.name == "performance.md" else declared
         for flag in sorted(set(re.findall(r"`(--[a-z][a-z0-9-]+)", text))):
-            if flag not in declared:
+            if flag not in known:
                 missing.append(f"{chapter.name}: {flag}")
     assert not missing, ("the manual names flags no command declares — renamed, or never existed:\n  "
                          + "\n  ".join(missing))
