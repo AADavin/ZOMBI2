@@ -26,4 +26,4 @@ driven: https://aadavin.github.io/ZOMBI2/docs/agent-setup/prompt.txt
 - [Python API](https://aadavin.github.io/ZOMBI2/docs/api/)
 - [Gallery, every figure with its code](https://aadavin.github.io/ZOMBI2/gallery.html)
 - [Repository](https://github.com/AADavin/zombi2)
-- [Cite: ZOMBI2 preprint DOI 10.64898/2026.12.06.771687](https://doi.org/10.64898/2026.12.06.771687)
+- [Cite: ZOMBI2 preprint DOI 10.64898/2026.12.06.771687](https://www.biorxiv.org/content/10.64898/2026.12.06.771687v1)

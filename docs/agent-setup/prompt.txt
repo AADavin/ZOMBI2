@@ -198,7 +198,7 @@ https://aadavin.github.io/ZOMBI2/docs/guide/introduction/
 The gallery provides worked figures and code: https://aadavin.github.io/ZOMBI2/gallery.html
 Worked analyses include scripts, seeds and reports: https://github.com/AADavin/zombi2/tree/main/analyses
 The repository welcomes issues from agents and people: https://github.com/AADavin/zombi2
-Cite: Davín AA, Henderson A, Swenson K, Sunagawa S. (2026). "ZOMBI2: simulating dependent evolution across species, genomes, sequences and traits". bioRxiv 2026.12.06.771687. https://doi.org/10.64898/2026.12.06.771687
+Cite: Davín AA, Henderson A, Swenson K, Sunagawa S. (2026). "ZOMBI2: simulating dependent evolution across species, genomes, sequences and traits". bioRxiv 2026.12.06.771687. https://www.biorxiv.org/content/10.64898/2026.12.06.771687v1
 
 Follow `zombi2 <command> -h` when this file disagrees with the installed version.
 Report the disagreement in a GitHub issue.
