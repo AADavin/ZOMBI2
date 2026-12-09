@@ -173,16 +173,16 @@ each, with the code that produced it: [species trees](https://aadavin.github.io/
 
 ## Citation
 
-Cite the software by its DOI, which covers every version:
+When you use ZOMBI2, cite the preprint:
 
-> Davín, A. A. (2026). ZOMBI2. Zenodo. https://doi.org/10.5281/zenodo.23168059
+> Davín AA, Henderson A, Swenson K, Sunagawa S. (2026). "ZOMBI2: simulating dependent evolution across species, genomes, sequences and traits". bioRxiv 2026.12.06.771687. https://www.biorxiv.org/content/10.64898/2026.12.06.771687v1
 
-To pin the version you used, take that release's own DOI from the
-[Zenodo record](https://doi.org/10.5281/zenodo.23168059). GitHub's "Cite this repository" button
-reads [`CITATION.cff`](CITATION.cff) and gives the same metadata in BibTeX or APA.
+To record the exact version you ran, also give that release's Zenodo DOI from the
+[Zenodo record](https://doi.org/10.5281/zenodo.23168059).
 
-A ZOMBI2 paper is in preparation; this section will name it once it is out. For ZOMBI 1, cite
-[Davín et al. (2020)](https://doi.org/10.1093/bioinformatics/btz710).
+GitHub's "Cite this repository" button reads [`CITATION.cff`](CITATION.cff) and gives the preprint.
+
+Cite the [2020 paper](https://doi.org/10.1093/bioinformatics/btz710) only for ZOMBI 1.
 
 ## License
 
