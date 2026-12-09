@@ -175,7 +175,7 @@ each, with the code that produced it: [species trees](https://aadavin.github.io/
 
 When you use ZOMBI2, cite the preprint:
 
-> Davín AA, Henderson A, Swenson K, Sunagawa S. (2026). "ZOMBI2: simulating dependent evolution across species, genomes, sequences and traits". bioRxiv 2026.12.06.771687. https://www.biorxiv.org/content/10.64898/2026.12.06.771687v1
+> Davín AA, Henderson A, Swenson K, Sunagawa S. (2026). "ZOMBI2: simulating dependent evolution across species, genomes, sequences and traits". bioRxiv 2026.12.06.771687. https://doi.org/10.64898/2026.12.06.771687
 
 To record the exact version you ran, also give that release's Zenodo DOI from the
 [Zenodo record](https://doi.org/10.5281/zenodo.23168059).
