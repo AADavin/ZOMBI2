@@ -12,6 +12,7 @@ which moves the entries below from `[Unreleased]` into a dated version section.
 ### Changed
 
 - Updated the README and performance page with the measured 0.64.2 study, raw records and reproduction scripts. The performance figure now compares complete gene-tree runtimes with AsymmeTree and keeps its legend clear of the bars.
+- Citation text and `CITATION.cff` now point to the ZOMBI2 preprint. (#510)
 
 ## [0.64.2] - 2026-11-26
 
